@@ -8,9 +8,11 @@ the number of attacks in a country correlates with its happiness score, trust in
 Contributors: Julius Wagt, Hendrik Huang, Martijn Messanella
 
 ## Contents
+```
 terror.ipynb          The analysis notebook.
 requirements.txt      The Python packages the notebook needs.
 figures/              The figures produced by the notebook (see the note on results below).
+```
 
 ## Data
 The data files are not part of the repository (the data/ folder is ignored by git). Download them from Kaggle,
