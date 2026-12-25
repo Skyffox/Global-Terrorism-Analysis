@@ -9,18 +9,18 @@ Contributors: Julius Wagt, Hendrik Huang, Martijn Messanella
 
 ## Contents
 ```
-terror.ipynb          The analysis notebook.
-requirements.txt      The Python packages the notebook needs.
-figures/              The figures produced by the notebook (see the note on results below).
+terror.ipynb          # The analysis notebook.
+requirements.txt      # The Python packages the notebook needs.
+figures/              # The figures produced by the notebook (see the note on results below).
 ```
 
 ## Data
-The data files are not part of the repository (the data/ folder is ignored by git). Download them from Kaggle,
-which needs a free Kaggle account, and place them in a data/ folder next to the notebook:
+The data files are not part of the repository (the `data/` folder is ignored by git). Download them from Kaggle,
+which needs a free Kaggle account, and place them in a `data/` folder next to the notebook:
 
-data/globalterrorismdb_0718dist.csv   Global Terrorism Database, July 2018 release (about 150 MB):
+`data/globalterrorismdb_0718dist.csv` Global Terrorism Database, July 2018 release (about 150 MB):
                                       https://www.kaggle.com/datasets/START-UMD/gtd
-data/2015.csv, 2016.csv, 2017.csv     World Happiness Report 2015, 2016 and 2017:
+`data/2015.csv, 2016.csv, 2017.csv`  World Happiness Report 2015, 2016 and 2017:
                                       https://www.kaggle.com/datasets/unsdsn/world-happiness
 
 Kaggle downloads each dataset as a zip file; extract the files listed above from it. If a file is
