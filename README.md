@@ -1,5 +1,4 @@
-Scientific Data Analysis project: Analysing Terrorist Attacks
-==============================================================
+# Scientific Data Analysis project: Analysing Terrorist Attacks
 
 An analysis of the Global Terrorism Database: when and where attacks happen, whether they follow
 a pattern in time (Fourier analysis and hypothesis tests), where they cluster (DBSCAN), and whether
@@ -8,18 +7,12 @@ the number of attacks in a country correlates with its happiness score, trust in
 
 Contributors: Julius Wagt, Hendrik Huang, Martijn Messanella
 
-
-Contents
---------
-
+## Contents
 terror.ipynb          The analysis notebook.
 requirements.txt      The Python packages the notebook needs.
 figures/              The figures produced by the notebook (see the note on results below).
 
-
-Data
-----
-
+## Data
 The data files are not part of the repository (the data/ folder is ignored by git). Download them from Kaggle,
 which needs a free Kaggle account, and place them in a data/ folder next to the notebook:
 
@@ -34,10 +27,7 @@ missing, the notebook stops with a message that names the page to download it fr
 The column names of the happiness files differ per year; the notebook normalises them, e.g.
 "Economy (GDP per Capita)" and "Economy..GDP.per.Capita." both become economy_gdp_per_capita.
 
-
-Requirements
-------------
-
+## Requirements
 The notebook is written for current releases of the scientific Python stack; requirements.txt
 lists the packages with the minimum versions it needs.
 
@@ -63,10 +53,7 @@ binary before saving the video:
 import imageio_ffmpeg
 plt.rcParams["animation.ffmpeg_path"] = imageio_ffmpeg.get_ffmpeg_exe()
 
-
-Running
--------
-
+## Running
 Start Jupyter in this folder and run terror.ipynb from top to bottom:
 
 jupyter notebook terror.ipynb
